@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+venv/
+.env
+*.db
+
+# ML Models (large binary files)
+*.tflite
+*.h5
+*.pb
+*.onnx
+data/models/*.tflite
+ml/outputs/
+
+# Datasets (too large for git)
+ml/datasets/nigerian_crops/
+backend/data/raw/
+backend/data/processed/
+
+# Node / React Native
+node_modules/
+mobile/ios/Pods/
+mobile/android/.gradle/
+mobile/android/app/build/
+mobile/android/build/
+*.apk
+*.aab
+*.ipa
+.expo/
+.metro-health-check*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+
+# Test coverage
+coverage/
+htmlcov/
+.pytest_cache/
+
+# Docker
+docker-compose.override.yml

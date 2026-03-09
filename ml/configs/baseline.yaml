@@ -1,0 +1,54 @@
+# AI Crop Doctor - Baseline Training Configuration
+# MobileNetV2 transfer learning for Nigerian crop disease classification
+
+version: "v0.1.0"
+experiment_name: "baseline_nigerian_crops"
+
+# Data
+data_dir: "datasets/nigerian_crops"  # Structure: crop___disease/image.jpg
+input_size: 224
+batch_size: 32
+
+# Training Phase 1: Top layers only
+phase1_epochs: 10
+learning_rate: 0.001
+
+# Training Phase 2: Fine-tuning
+phase2_epochs: 20
+fine_tune_lr: 0.00001
+early_stopping_patience: 5
+
+# Model
+architecture: "MobileNetV2"
+pretrained_weights: "imagenet"
+dropout_rate: 0.3
+
+# Output
+output_dir: "outputs/baseline"
+
+# Target crops for v1 (datasets must follow crop___disease naming)
+target_crops:
+  - cassava
+  - maize
+  - rice
+  - tomato
+
+# Expected dataset structure:
+# datasets/nigerian_crops/
+#   cassava___mosaic_disease/
+#     img001.jpg
+#     img002.jpg
+#   cassava___brown_streak/
+#     img001.jpg
+#   cassava___bacterial_blight/
+#     img001.jpg
+#   cassava___healthy/
+#     img001.jpg
+#   maize___fall_armyworm/
+#     img001.jpg
+#   maize___leaf_blight/
+#     img001.jpg
+#   maize___streak_virus/
+#     img001.jpg
+#   maize___healthy/
+#     img001.jpg
