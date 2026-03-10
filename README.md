@@ -181,7 +181,6 @@ This project is licensed under the MIT License — see [LICENSE](LICENSE) for de
 
 **Adedamola Fasakin**
 - Chemical Engineer (Obafemi Awolowo University)
-- M.Sc. Computer Science (in progress)
 - AYuTe Africa Challenge Nigeria 2026 Participant
 
 ---
